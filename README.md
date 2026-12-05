@@ -4,3 +4,5 @@
 2. `npm install` then `npm run dev` to preview, `npm run build` to create `dist/`.
 3. Netlify: connect the repo (settings come from `netlify.toml`) or upload the `dist` folder.
 4. Edit text and data in `src/data.js` (contact details are in `CFG` at the top).
+
+live: https://mmmum.netlify.app/
